@@ -3,7 +3,8 @@
 提供三种截图方式供使用
 
 * BitBlt
-  * 兼容性最好，但是性能稍差，下面两个不能用的情况下使用这个
+  * 兼容性最好，但是性能稍差，下面两个不能用的情况下使用这个。
+  * 部分Win11由于显卡设置原因可能无法使用这个选项
 * WindowsGraphicsCapture
   * Win10 早期版本可能使用有问题
 * DwmGetDxSharedSurface
