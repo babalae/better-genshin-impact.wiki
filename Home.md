@@ -6,6 +6,7 @@
   * 兼容性最好，但是性能稍差，下面两个不能用的情况下使用这个。
   * 部分Win11由于显卡设置原因可能无法使用这个选项
 * WindowsGraphicsCapture
+  * 性能好
   * Win10 早期版本可能使用有问题
 * DwmGetDxSharedSurface
   * 性能和上面这个差不多
