@@ -67,7 +67,7 @@
 
 独立任务执行的时候，所有实时触发任务（自动拾取、自动剧情等）都会暂停
 
-## 自动七圣召唤（迁移中...）
+## 自动七圣召唤
 
 https://github.com/babalae/genius-invokation-auto-toy
 
