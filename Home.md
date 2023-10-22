@@ -69,7 +69,29 @@
 
 ## 自动七圣召唤
 
-https://github.com/babalae/genius-invokation-auto-toy
+老版本：https://github.com/babalae/genius-invokation-auto-toy
+
+演示视频：[📺BV1Lu4y1R7kM](https://www.bilibili.com/video/BV1Lu4y1R7kM/) 
+
+1、首先你的牌组必须是 **【莫娜、砂糖、琴】** 或者 **【刻晴、雷电将军、甘雨】** （其他牌组可以参考下面的“自定义自动打牌策略”），顺序不能变，带什么牌无所谓。（[颠勺牌组玩法来源](https://www.bilibili.com/video/BV1ZP41197Ws)，雷神牌组来源NGA）
+
+<img width="300px" src="https://raw.githubusercontent.com/babalae/genius-invokation-auto-toy/main/Image/p1.png"/>
+<br>
+<img width="300px" src="https://github.com/babalae/genius-invokation-auto-toy/assets/15783049/26b87618-473c-4a48-b5b3-dab0842118d5"/>
+
+2、**只支持 `1920x1080` 分辨率的游戏，其他 `16:9` 分辨率能用但是识别效果感人**
+
+3、在游戏内进入七圣召唤对局，到**初始手牌**界面，如下图：
+
+<img width="500px" src="https://raw.githubusercontent.com/babalae/genius-invokation-auto-toy/main/Image/p2.png"/>
+
+4、然后直接点击“开始”进行自动打牌，双手离开键盘鼠标。
+
+### 自定义自动打牌策略
+
+在软件当前目录的 `Config\AutoGeniusInvokation` 的文件夹下，复制一个策略示例txt文件，自行参考格式编辑即可，注意技能1~3是**从右往左数**的。软件会自动根据行动策略和当前对局情况来切换角色和使用技能。
+
+如果你有更好的卡组策略、或者是某种情况下的针对解法，欢迎发[Issue](https://github.com/babalae/better-genshin-impact/issues)分享~
 
 ## 自动伐木（迁移中...）
 
