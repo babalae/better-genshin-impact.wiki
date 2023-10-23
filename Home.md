@@ -56,12 +56,12 @@
 
 需要手动选择鱼饵并抛竿。后续提竿和完成钓鱼进度会自动进行。
 
-具体效果见：(genshin-fishing-toy)[https://github.com/babalae/genshin-fishing-toy]
+具体效果见：[genshin-fishing-toy](https://github.com/babalae/genshin-fishing-toy)
 
 
 ### 自动抛竿
 
-自动抛竿研发中...
+基于YOLOv8的自动抛竿研发中...
 
 # 独立任务
 
