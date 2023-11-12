@@ -9,6 +9,7 @@
 * WindowsGraphicsCapture
   * 性能好
   * Win10 早期版本可能使用有问题
+  * 有缓存，可能出现奇怪的问题
 * DwmGetDxSharedSurface
   * 性能和上面这个差不多
 
