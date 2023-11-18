@@ -1,8 +1,8 @@
 
 > [!IMPORTANT]  
-> ** Wiki文档已经迁移至：https://bgi.huiyadan.com/doc.html **
+> **Wiki文档已经迁移至：https://bgi.huiyadan.com/doc.html**
 > 
-> ** 这里的文档不是最新的！！！ **
+> **这里的文档不是最新的！！！ **
 
 
 # 启动
