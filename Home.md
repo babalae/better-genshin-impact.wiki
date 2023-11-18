@@ -1,3 +1,10 @@
+
+> [!IMPORTANT]  
+> ** Wiki文档已经迁移至：https://bgi.huiyadan.com/doc.html **
+> 
+> ** 这里的文档不是最新的！！！ **
+
+
 # 启动
 
 ## 截图方式
